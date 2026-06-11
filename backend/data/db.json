@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Veronika",
+      "email": "test@example.com",
+      "passwordHash": "1000:demo:demo",
+      "token": "demo-token"
+    },
+    {
+      "id": 1781209667216,
+      "name": "Veronika",
+      "email": "veronika@example.com",
+      "passwordHash": "1000:35945440e57f2797:7663b2df5e4921a44f963f43322c8a5409dec10ed53d374f2ee4495d615c12ce",
+      "token": "de1b837edef05d30dd9456c8287261058d0555147116b546"
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Підготовка до МКР",
+      "content": "Потрібно завершити практичну частину, зробити скріни та оформити звіт.",
+      "priority": "high",
+      "completed": false,
+      "createdAt": "2026-06-11T10:00:00.000Z",
+      "updatedAt": "2026-06-11T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Список завдань",
+      "content": "Перевірити пошук, сортування, авторизацію та статистику нотаток.",
+      "priority": "medium",
+      "completed": true,
+      "createdAt": "2026-06-10T15:30:00.000Z",
+      "updatedAt": "2026-06-10T15:30:00.000Z"
+    },
+    {
+      "id": 1781209770667,
+      "userId": 1781209667216,
+      "title": "Підготовка до КР",
+      "content": "Текст для нотатки для підготовки до КР",
+      "priority": "high",
+      "completed": false,
+      "createdAt": "2026-06-11T20:29:30.667Z",
+      "updatedAt": "2026-06-11T20:29:30.667Z"
+    }
+  ],
+  "stats": {
+    "created": 3,
+    "deleted": 0,
+    "completed": 1
+  }
+}

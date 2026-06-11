@@ -1,0 +1,27 @@
+{
+  "name": "personal-notes-backend",
+  "version": "1.0.0",
+  "description": "Backend for personal notes information system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "notes",
+    "json-storage",
+    "jest"
+  ],
+  "author": "Veronika Antonovskaya",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.3"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
